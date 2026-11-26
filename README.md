@@ -4,6 +4,15 @@
 
 > AI-powered assistant for writing and improving messages.
 
+| Project Information | Details |
+|---|---|
+| Project ID | NS-017 |
+| Direction | Infotech |
+| Development Phase | Phase II |
+| Version | Not tagged |
+| Platform | Telegram / OpenClaw |
+| Status | Product (currently offline) |
+
 ## 💻 Project Run
 
 * Open with Telegram: @NebulaStackBot
